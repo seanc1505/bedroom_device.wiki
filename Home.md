@@ -22,10 +22,18 @@ To develop a mountable self contained user interface in my bedroom. Customizable
 4. To do List (+check them off)
 5. Habit tracker
 6. River Levels (bar chart with running ranges)
-7. Workouts
-8. Strava logs
+7. Workouts (display all workouts, allow to skip through each exercise) have a workout timer
+8. Strava logs (show latest activitites, activity log, fitness vs freshness etc)
 9. Swell
 10. Timers
 11. Sleep tracking
 12. Fitness Scores
 13. Photo memories
+
+
+### Ways I want to interact
+
+1. A small custom keyboard with specific keys to access various parts
+2. a roller ball mouse set up
+3. dial for entering stats 
+4. Voice control access to alarms, music, forecasts timers etc
